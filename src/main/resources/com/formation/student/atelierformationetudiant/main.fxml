@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.formation.student.atelierformationetudiant.controller.MainController"
+            stylesheets="@style.css" prefWidth="950" prefHeight="600">
+
+    <!-- ========= HEADER AVEC LOGO ======== -->
+    <top>
+        <HBox spacing="20" alignment="CENTER_LEFT" style="-fx-padding:15; -fx-background-color:white; -fx-border-color:#dcdcdc; -fx-border-width:0 0 2 0;">
+
+            <ImageView fitHeight="50" preserveRatio="true">
+                <image>
+                    <Image url="@ENSAT.jpeg"/> <!-- 🔥 ton logo ici -->
+                </image>
+            </ImageView>
+
+            <Label text="Gestion des Formations" styleClass="title-main"/>
+        </HBox>
+    </top>
+
+    <!-- ========= ZONE FORMATION ========= -->
+    <center>
+        <VBox spacing="15" alignment="TOP_CENTER" style="-fx-padding:20;">
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Formation :" style="-fx-font-size:15;"/>
+                <ComboBox fx:id="comboFormation" prefWidth="220"/>
+
+                <Button text="Ajouter"    onAction="#addFormation"    styleClass="btn-add"/>
+                <Button text="Modifier"   onAction="#editFormation"   styleClass="btn-edit"/>
+                <Button text="Supprimer"  onAction="#deleteFormation" styleClass="btn-delete"/>
+            </HBox>
+
+            <TableView fx:id="tableStudent" prefHeight="400" styleClass="table-main">
+                <columns>
+                    <TableColumn fx:id="colId"            text="ID"                prefWidth="120"/>
+                    <TableColumn fx:id="colName"          text="Nom"               prefWidth="200"/>
+                    <TableColumn fx:id="colMoy"           text="Moyenne"           prefWidth="160"/>
+                    <TableColumn fx:id="colMoyFormation"  text="Moy. Formation"    prefWidth="180"/>
+                </columns>
+            </TableView>
+
+            <HBox spacing="20" alignment="CENTER">
+                <Button text="Ajouter étudiant"   styleClass="btn-add"    onAction="#openAddWindow"/>
+                <Button text="Modifier étudiant"  styleClass="btn-edit"   onAction="#editStudent"/>
+                <Button text="Supprimer étudiant" styleClass="btn-delete" onAction="#deleteStudent"/>
+            </HBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

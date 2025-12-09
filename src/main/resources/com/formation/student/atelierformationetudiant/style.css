@@ -1,0 +1,68 @@
+/* ================= GLOBAL ================= */
+.root{
+    -fx-font-family:'Segoe UI',Arial;
+    -fx-background-color:#ecf0f1;
+}
+
+/* ================= TITRES ================= */
+.title-main{
+    -fx-font-size:26px;
+    -fx-font-weight:bold;
+    -fx-text-fill:#2c3e50;
+}
+
+/* ================= BUTTONS ================= */
+.btn-add{
+    -fx-background-color:#27ae60;
+    -fx-text-fill:white;
+    -fx-padding:8 18;
+    -fx-background-radius:6;
+}
+.btn-add:hover{ -fx-background-color:#2ecc71; }
+
+.btn-edit{
+    -fx-background-color:#2980b9;
+    -fx-text-fill:white;
+    -fx-padding:8 18;
+    -fx-background-radius:6;
+}
+.btn-edit:hover{ -fx-background-color:#3498db; }
+
+.btn-delete{
+    -fx-background-color:#c0392b;
+    -fx-text-fill:white;
+    -fx-padding:8 18;
+    -fx-background-radius:6;
+}
+.btn-delete:hover{ -fx-background-color:#e74c3c; }
+
+/* ================= TABLE ================= */
+.table-main{
+    -fx-background-color:white;
+    -fx-border-color:#bdc3c7;
+    -fx-border-radius:8;
+    -fx-padding:5;
+}
+.table-view .column-header-background{
+    -fx-background-color:#2980b9;
+}
+.table-view .column-header-background .label{
+    -fx-text-fill:white;
+    -fx-font-weight:bold;
+}
+.table-row-cell:hover{ -fx-background-color:#eaf2f8; }
+.table-row-cell:selected{ -fx-background-color:#d4e6f1; }
+
+/* ================= FORM ADD ================= */
+.form-field{
+    -fx-background-radius:8;
+    -fx-padding:8;
+    -fx-font-size:15px;
+    -fx-background-color:#f2f2f2;
+    -fx-border-color:#dcdcdc;
+}
+.form-field:focused{
+    -fx-background-color:white;
+    -fx-border-color:#3498db;
+    -fx-effect:dropshadow(three-pass-box,rgba(52,152,219,0.4),8,0,0,2);
+}

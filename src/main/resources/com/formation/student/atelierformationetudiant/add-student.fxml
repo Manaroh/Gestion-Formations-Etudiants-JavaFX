@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.formation.student.atelierformationetudiant.controller.AddStudentController"
+      stylesheets="@style.css"
+      style="-fx-padding:20; -fx-background-color:#FFFFFF; -fx-border-radius:10; -fx-background-radius:10;">
+
+    <Label text="Ajouter un étudiant" styleClass="title-add"/>
+
+    <TextField fx:id="txtId" promptText="ID" styleClass="form-field"/>
+    <TextField fx:id="txtName" promptText="Nom de l'étudiant" styleClass="form-field"/>
+    <TextField fx:id="txtMoy" promptText="Moyenne (0-20)" styleClass="form-field"/>
+    <ComboBox fx:id="comboFormationAdd" promptText="Sélectionner formation" styleClass="form-field"/>
+
+    <Button text="Enregistrer" onAction="#saveStudent" styleClass="button-add"/>
+</VBox>
